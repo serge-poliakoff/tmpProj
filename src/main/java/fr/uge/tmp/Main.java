@@ -6,6 +6,7 @@ public class Main {
 
     public int choice(int int_num){
         if (int_num > 5){
+            int_num++; int_num--;
             IO.println(int_num);
             return int_num;
         }else{
